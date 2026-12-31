@@ -140,7 +140,7 @@ Docker	Containers and development environments
 🐍 CONTRIBUTION SYSTEM
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/matscruz/matscruz/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
 </div>
 
 ⸻
